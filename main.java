@@ -27,3 +27,10 @@ public class App {
         student5.isFreeLunchWinner();
     }
 }
+/*During the process of this assignment one of the things I learned was the way to create a 
+random integer in java because I had forgotten and make it over a certain range of numbers.
+I also got to practice the methods and the this. function to call the attributes of the students into the 
+if statements to see if they are on honor role or if they get free lunch that day.
+ */
+    
+
